@@ -1,11 +1,9 @@
+
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 
 export default defineConfig({
+  base: '/Pari_Birthday/',
   plugins: [react(), tailwindcss()],
-  preview: {
- base: '/Pari_Birthday/',
-    allowedHosts: true,
-  },
 })
