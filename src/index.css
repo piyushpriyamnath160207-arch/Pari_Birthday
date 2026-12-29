@@ -1,0 +1,328 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #fff9f5;
+  --color-cream-soft: #fdf3ee;
+  --color-blush: #fadce6;
+  --color-blush-deep: #f5c3d4;
+  --color-rose: #d95d84;
+  --color-rose-soft: #e686a5;
+  --color-lavender: #e8dff5;
+  --color-lavender-deep: #c9b5e8;
+  --color-plum: #2c1638;
+  --color-plum-soft: #432354;
+  --color-plum-muted: #6e5078;
+  --color-gold: #d4a052;
+  --color-gold-light: #f2d59b;
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-script: "Caveat", "Segoe Script", cursive;
+  --font-calligraphy: "Great Vibes", "Brush Script MT", cursive;
+}
+
+:root {
+  --cream: #fff9f5;
+  --blush: #fadce6;
+  --rose: #d95d84;
+  --lavender: #e8dff5;
+  --plum: #2c1638;
+  --gold: #d4a052;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--cream);
+  color: var(--plum);
+  overflow-x: hidden;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: var(--cream);
+  color: var(--plum);
+  margin: 0;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: #f5c3d4;
+  color: #2c1638;
+}
+
+/* Editorial typography utilities */
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+.font-hand {
+  font-family: var(--font-script);
+}
+
+.font-flourish {
+  font-family: var(--font-calligraphy);
+}
+
+/* Delicate scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #fdf3ee;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #f2b6c8, #c9b5e8);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #d95d84, #8f6bb8);
+}
+
+/* Soft paper & scrapbook textures */
+.paper-grain {
+  background-image:
+    radial-gradient(rgba(196, 134, 155, 0.09) 1px, transparent 1px),
+    radial-gradient(rgba(165, 130, 196, 0.07) 1px, transparent 1px);
+  background-size: 28px 28px;
+  background-position: 0 0, 14px 14px;
+}
+
+.letter-paper {
+  background-color: #fffbf6;
+  background-image:
+    linear-gradient(90deg, transparent 0px, transparent 54px, rgba(217, 93, 132, 0.16) 54px, rgba(217, 93, 132, 0.16) 55px, transparent 55px),
+    repeating-linear-gradient(
+      to bottom,
+      transparent 0px,
+      transparent 35px,
+      rgba(204, 174, 185, 0.24) 35px,
+      rgba(204, 174, 185, 0.24) 36px
+    );
+  box-shadow:
+    0 24px 70px rgba(44, 22, 56, 0.12),
+    0 4px 16px rgba(217, 93, 132, 0.08),
+    inset 0 0 80px rgba(242, 213, 155, 0.18);
+}
+
+@media (max-width: 640px) {
+  .letter-paper {
+    background-image: repeating-linear-gradient(
+      to bottom,
+      transparent 0px,
+      transparent 31px,
+      rgba(204, 174, 185, 0.22) 31px,
+      rgba(204, 174, 185, 0.22) 32px
+    );
+  }
+}
+
+/* Washi tape accent for scrapbook Polaroids */
+.washi-tape {
+  background: linear-gradient(
+    90deg,
+    rgba(247, 198, 217, 0.62),
+    rgba(232, 223, 245, 0.62),
+    rgba(247, 198, 217, 0.56)
+  );
+  backdrop-filter: blur(2px);
+  box-shadow: 0 2px 6px rgba(44, 22, 56, 0.08);
+}
+
+.washi-tape-gold {
+  background: linear-gradient(
+    90deg,
+    rgba(242, 213, 155, 0.62),
+    rgba(255, 244, 220, 0.65),
+    rgba(242, 213, 155, 0.58)
+  );
+  backdrop-filter: blur(2px);
+  box-shadow: 0 2px 6px rgba(44, 22, 56, 0.08);
+}
+
+/* Subtle metallic gold text gradient */
+.text-gold-shimmer {
+  background: linear-gradient(110deg, #b88035 0%, #f2d59b 42%, #d4a052 65%, #b88035 100%);
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shimmer 6s linear infinite;
+}
+
+.text-rose-gradient {
+  background: linear-gradient(120deg, #8e3b68 0%, #d95d84 48%, #a662b8 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 0% center;
+  }
+  100% {
+    background-position: 220% center;
+  }
+}
+
+/* Twinkle animation for stars */
+@keyframes twinkle {
+  0%, 100% {
+    opacity: 0.25;
+    transform: scale(0.85);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.25);
+  }
+}
+
+.star-twinkle {
+  animation: twinkle var(--twinkle-duration, 3.5s) ease-in-out var(--twinkle-delay, 0s) infinite;
+}
+
+/* Shooting star across night sky */
+@keyframes shooting-star {
+  0% {
+    transform: translate3d(0, 0, 0) rotate(-32deg);
+    opacity: 0;
+  }
+  5% {
+    opacity: 1;
+  }
+  28% {
+    transform: translate3d(-420px, 260px, 0) rotate(-32deg);
+    opacity: 0;
+  }
+  100% {
+    transform: translate3d(-420px, 260px, 0) rotate(-32deg);
+    opacity: 0;
+  }
+}
+
+.shooting-star {
+  animation: shooting-star 9s ease-in-out infinite;
+}
+
+/* Soft candle flame flicker */
+@keyframes candle-flicker {
+  0%, 100% {
+    transform: translateX(-50%) scaleY(1) scaleX(1) rotate(-1.5deg);
+    opacity: 0.96;
+  }
+  25% {
+    transform: translateX(-50%) scaleY(1.1) scaleX(0.92) rotate(2deg);
+    opacity: 1;
+  }
+  50% {
+    transform: translateX(-50%) scaleY(0.94) scaleX(1.04) rotate(-2deg);
+    opacity: 0.9;
+  }
+  75% {
+    transform: translateX(-50%) scaleY(1.06) scaleX(0.95) rotate(1deg);
+    opacity: 1;
+  }
+}
+
+.flame-flicker {
+  transform-origin: center bottom;
+  animation: candle-flicker 1.4s ease-in-out infinite;
+}
+
+/* Smoke rising when candles blow out */
+@keyframes smoke-rise {
+  0% {
+    opacity: 0.7;
+    transform: translate(-50%, 0) scale(0.7);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(calc(-50% + var(--smoke-drift, 14px)), -56px) scale(2.1);
+  }
+}
+
+.smoke-wisp {
+  animation: smoke-rise 2.2s ease-out forwards;
+}
+
+/* Gentle petal fall */
+@keyframes petal-fall {
+  0% {
+    transform: translate3d(0, -10vh, 0) rotate(0deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: var(--petal-opacity, 0.55);
+  }
+  50% {
+    transform: translate3d(var(--petal-sway, 40px), 48vh, 0) rotate(190deg);
+  }
+  90% {
+    opacity: var(--petal-opacity, 0.55);
+  }
+  100% {
+    transform: translate3d(calc(var(--petal-sway, 40px) * -0.5), 108vh, 0) rotate(380deg);
+    opacity: 0;
+  }
+}
+
+.falling-petal {
+  animation: petal-fall var(--petal-duration, 16s) linear var(--petal-delay, 0s) infinite;
+}
+
+/* Floating gentle heart drift */
+@keyframes float-up {
+  0% {
+    transform: translate3d(0, 0, 0) scale(0.8);
+    opacity: 0;
+  }
+  18% {
+    opacity: var(--heart-opacity, 0.45);
+  }
+  82% {
+    opacity: var(--heart-opacity, 0.45);
+  }
+  100% {
+    transform: translate3d(var(--heart-sway, 25px), -95vh, 0) scale(1.1);
+    opacity: 0;
+  }
+}
+
+.floating-heart {
+  animation: float-up var(--heart-duration, 18s) ease-in-out var(--heart-delay, 0s) infinite;
+}
+
+/* Envelope 3D perspective helper */
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.perspective-1200 {
+  perspective: 1200px;
+}
+
+/* Hide default cursor gently on non-touch desktops when custom cursor active */
+@media (pointer: fine) {
+  body.custom-cursor-active {
+    cursor: none;
+  }
+  body.custom-cursor-active a,
+  body.custom-cursor-active button,
+  body.custom-cursor-active [role="button"] {
+    cursor: none;
+  }
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
