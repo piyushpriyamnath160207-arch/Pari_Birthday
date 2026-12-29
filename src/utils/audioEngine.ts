@@ -56,9 +56,9 @@ class RomanticAudioEngine {
     // Try optional local music file first (silently fall back to synth if absent)
     if (!this.htmlAudio) {
       try {
-        const res = await fetch('/assets/music.mp3', { method: 'HEAD' });
+        const res = await fetch(`${import.meta.env.BASE_URL}assets/music.mp3`, { method: 'HEAD' });
         if (res.ok && (res.headers.get('content-type') || '').includes('audio')) {
-          this.htmlAudio = new Audio('/assets/music.mp3');
+          this.htmlAudio = new Audio(`${import.meta.env.BASE_URL}assets/music.mp3`);
           this.htmlAudio.loop = true;
           this.htmlAudio.volume = this.muted ? 0 : 0.42;
           await this.htmlAudio.play();

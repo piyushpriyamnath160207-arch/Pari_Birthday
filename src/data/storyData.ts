@@ -20,7 +20,7 @@ export const RELATIONSHIP_DATES = {
 // Hero portrait of Pari (1200x1600) — pink & magenta saree matching our palette
 export const HERO_PORTRAIT: PhotoItem = {
   id: 'pari-hero',
-  src: '/assets/photos/pari/pari-01.jpeg',
+  src: `${import.meta.env.BASE_URL}assets/photos/pari/pari-01.jpeg`,
   alt: 'Pari smiling over her shoulder in a pastel pink and magenta saree',
   caption: 'The smile that lights up my entire world',
   aspect: '3 / 4',
@@ -38,7 +38,7 @@ export const TIMELINE_MILESTONES = [
       'What felt like an ordinary conversation quietly became the most extraordinary beginning of my life. Message by message, laugh by laugh, you started feeling less like someone I had just met and more like the person my heart had been waiting to know.',
     photo: {
       id: 'timeline-01',
-      src: '/assets/photos/couple/couple-01.jpeg',
+      src: `${import.meta.env.BASE_URL}assets/photos/couple/couple-01.jpeg`,
       alt: 'Us smiling together on a bright sunny day',
       caption: 'Where every little conversation turned into my favorite part of the day.',
       dateNote: 'Aug 2023',
@@ -55,7 +55,7 @@ export const TIMELINE_MILESTONES = [
       'Our friendship gently bloomed into love, and that single date became one of the most special days I will ever hold close. Since 2 September 2023, you have been my safe place, my loudest cheerleader, my quiet calm, and the truest joy in every season.',
     photo: {
       id: 'timeline-02',
-      src: '/assets/photos/couple/couple-05.jpeg',
+      src: `${import.meta.env.BASE_URL}assets/photos/couple/couple-05.jpeg`,
       alt: 'A warm close embrace together in traditional attire',
       caption: 'The day friendship found its forever home.',
       dateNote: 'Sep 2023',
@@ -69,7 +69,7 @@ export const TIMELINE_MILESTONES = [
 export const PARI_GALLERY: PhotoItem[] = [
   {
     id: 'pari-07',
-    src: '/assets/photos/pari/pari-07.jpeg',
+    src: `${import.meta.env.BASE_URL}assets/photos/pari/pari-07.jpeg`,
     alt: 'Pari in a soft pink floral dress surrounded by greenery',
     caption: 'Grace and warmth in every single step.',
     dateNote: 'Pure sunshine',
@@ -78,7 +78,7 @@ export const PARI_GALLERY: PhotoItem[] = [
   },
   {
     id: 'pari-02',
-    src: '/assets/photos/pari/pari-02.jpeg',
+    src: `${import.meta.env.BASE_URL}assets/photos/pari/pari-02.jpeg`,
     alt: 'Pari wearing a blue and white floral saree with a pink flower in her hair',
     caption: 'Softness that turns ordinary days into poetry.',
     dateNote: 'Timeless elegance',
@@ -87,7 +87,7 @@ export const PARI_GALLERY: PhotoItem[] = [
   },
   {
     id: 'pari-03',
-    src: '/assets/photos/pari/pari-03.jpeg',
+    src: `${import.meta.env.BASE_URL}assets/photos/pari/pari-03.jpeg`,
     alt: 'Serene close-up portrait of Pari looking gently downward',
     caption: 'The gentle calm I always come home to.',
     dateNote: 'Quiet beauty',
@@ -96,7 +96,7 @@ export const PARI_GALLERY: PhotoItem[] = [
   },
   {
     id: 'pari-04',
-    src: '/assets/photos/pari/pari-04.jpeg',
+    src: `${import.meta.env.BASE_URL}assets/photos/pari/pari-04.jpeg`,
     alt: 'Pari smiling in a green field beneath a clear blue sky',
     caption: 'Brighter than the clearest afternoon sky.',
     dateNote: 'Golden day',
@@ -105,7 +105,7 @@ export const PARI_GALLERY: PhotoItem[] = [
   },
   {
     id: 'pari-05',
-    src: '/assets/photos/pari/pari-05.jpeg',
+    src: `${import.meta.env.BASE_URL}assets/photos/pari/pari-05.jpeg`,
     alt: 'Pari in a crimson dress bathed in golden evening sunlight',
     caption: 'Quiet confidence, warm heart, endless charm.',
     dateNote: 'Evening glow',
@@ -114,7 +114,7 @@ export const PARI_GALLERY: PhotoItem[] = [
   },
   {
     id: 'pari-06',
-    src: '/assets/photos/pari/pari-06.jpeg',
+    src: `${import.meta.env.BASE_URL}assets/photos/pari/pari-06.jpeg`,
     alt: 'Pari smiling warmly in a pink blouse and white patterned saree',
     caption: 'My favorite smile in the entire world.',
     dateNote: 'Forever my favorite',
@@ -138,7 +138,7 @@ export const HEARTFELT_MESSAGES: string[] = [
 export const SCRAPBOOK_PHOTOS: PhotoItem[] = [
   {
     id: 'couple-11',
-    src: '/assets/photos/couple/couple-11.jpeg',
+    src: `${import.meta.env.BASE_URL}assets/photos/couple/couple-11.jpeg`,
     alt: 'A joyful dreamy embrace on a misty pathway',
     caption: 'A hug that feels like home.',
     dateNote: 'Favorite frame',
@@ -149,7 +149,7 @@ export const SCRAPBOOK_PHOTOS: PhotoItem[] = [
   },
   {
     id: 'couple-09',
-    src: '/assets/photos/couple/couple-09.jpeg',
+    src: `${import.meta.env.BASE_URL}assets/photos/couple/couple-09.jpeg`,
     alt: 'Smiling at each other under a flowering tree with a gentle breeze',
     caption: 'The way I still look at you.',
     dateNote: 'Wind & laughter',
@@ -160,7 +160,7 @@ export const SCRAPBOOK_PHOTOS: PhotoItem[] = [
   },
   {
     id: 'couple-04',
-    src: '/assets/photos/couple/couple-04.jpeg',
+    src: `${import.meta.env.BASE_URL}assets/photos/couple/couple-04.jpeg`,
     alt: 'Wide portrait together smiling in traditional cream and red attire',
     caption: 'Radiant together, always.',
     dateNote: 'Celebration day',
@@ -171,7 +171,7 @@ export const SCRAPBOOK_PHOTOS: PhotoItem[] = [
   },
   {
     id: 'couple-06',
-    src: '/assets/photos/couple/couple-06.jpeg',
+    src: `${import.meta.env.BASE_URL}assets/photos/couple/couple-06.jpeg`,
     alt: 'Standing side by side beneath a flowering gulmohar tree by green fields',
     caption: 'Every road feels like an adventure.',
     dateNote: 'This is going to be fun',
@@ -182,7 +182,7 @@ export const SCRAPBOOK_PHOTOS: PhotoItem[] = [
   },
   {
     id: 'couple-02',
-    src: '/assets/photos/couple/couple-02.jpeg',
+    src: `${import.meta.env.BASE_URL}assets/photos/couple/couple-02.jpeg`,
     alt: 'Full-length portrait together standing on a green lawn in festive wear',
     caption: 'My favorite team in the whole world.',
     dateNote: 'Side by side',
@@ -193,7 +193,7 @@ export const SCRAPBOOK_PHOTOS: PhotoItem[] = [
   },
   {
     id: 'couple-13',
-    src: '/assets/photos/couple/couple-13.jpeg',
+    src: `${import.meta.env.BASE_URL}assets/photos/couple/couple-13.jpeg`,
     alt: 'Pari resting her head warmly on his shoulder outdoors',
     caption: 'Peace is wherever you rest your head.',
     dateNote: 'Soft afternoon',
@@ -204,7 +204,7 @@ export const SCRAPBOOK_PHOTOS: PhotoItem[] = [
   },
   {
     id: 'couple-03',
-    src: '/assets/photos/couple/couple-03.jpeg',
+    src: `${import.meta.env.BASE_URL}assets/photos/couple/couple-03.jpeg`,
     alt: 'Playful outdoor selfie with Pari making a cute pout',
     caption: 'My favorite kind of silly.',
     dateNote: 'Unfiltered joy',
@@ -215,7 +215,7 @@ export const SCRAPBOOK_PHOTOS: PhotoItem[] = [
   },
   {
     id: 'couple-07',
-    src: '/assets/photos/couple/couple-07.jpeg',
+    src: `${import.meta.env.BASE_URL}assets/photos/couple/couple-07.jpeg`,
     alt: 'Close candid selfie surrounded by green foliage',
     caption: 'Little quiet moments I treasure most.',
     dateNote: 'Just us two',
@@ -226,7 +226,7 @@ export const SCRAPBOOK_PHOTOS: PhotoItem[] = [
   },
   {
     id: 'couple-10',
-    src: '/assets/photos/couple/couple-10.jpeg',
+    src: `${import.meta.env.BASE_URL}assets/photos/couple/couple-10.jpeg`,
     alt: 'Smiling close together under a lush green canopy',
     caption: 'You, me, and the open sky.',
     dateNote: 'Under the leaves',
@@ -237,7 +237,7 @@ export const SCRAPBOOK_PHOTOS: PhotoItem[] = [
   },
   {
     id: 'couple-12',
-    src: '/assets/photos/couple/couple-12.jpeg',
+    src: `${import.meta.env.BASE_URL}assets/photos/couple/couple-12.jpeg`,
     alt: 'Sunny day selfie together smiling warmly outdoors',
     caption: 'Even the smallest day glows with you.',
     dateNote: 'Always smiling',
@@ -251,7 +251,7 @@ export const SCRAPBOOK_PHOTOS: PhotoItem[] = [
 // Section 8: Our Future night-sky photo (1 unique couple photo — looking out at the horizon together!)
 export const FUTURE_PHOTO: PhotoItem = {
   id: 'couple-08',
-  src: '/assets/photos/couple/couple-08.jpeg',
+  src: `${import.meta.env.BASE_URL}assets/photos/couple/couple-08.jpeg`,
   alt: 'Standing together under a sweeping tree looking out toward golden light',
   caption: 'Hand in hand, looking toward all our tomorrows.',
   dateNote: 'Forever & always',
